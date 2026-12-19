@@ -15,14 +15,14 @@ Sungai Sulu Store Inventory Management System is a complete solution designed to
 
 | Feature | Description |
 |---------|-------------|
-| **🔐 Authentication** | Login with email/password, role-based access (Admin & Cashier) |
-| **📦 Product Management** | Add, edit, view, and delete products with categories |
-| **📊 Stock Management** | Real-time stock tracking with automatic updates |
-| **⚠️ Low Stock Alerts** | Automatic notifications when stock falls below reorder level |
-| **🛒 Sales Processing** | Fast checkout with automatic stock deduction |
-| **📈 Sales Reports** | Daily, weekly, and monthly sales reports |
-| **👥 Employee Management** | Manage cashier accounts (Admin only) |
-| **🗄️ Centralized Database** | All records stored securely in one place |
+| ** Authentication** | Login with email/password, role-based access (Admin & Cashier) |
+| ** Product Management** | Add, edit, view, and delete products with categories |
+| ** Stock Management** | Real-time stock tracking with automatic updates |
+| ** Low Stock Alerts** | Automatic notifications when stock falls below reorder level |
+| ** Sales Processing** | Fast checkout with automatic stock deduction |
+| ** Sales Reports** | Daily, weekly, and monthly sales reports |
+| ** Employee Management** | Manage cashier accounts (Admin only) |
+| ** Centralized Database** | All records stored securely in one place |
 
 ---
 
@@ -76,11 +76,11 @@ Sungai Sulu Store Inventory Management System is a complete solution designed to
 
 3. Low stock alert triggered
    Stock < Reorder Level → Alert on Admin Dashboard
-   ⚠️ Admin notified to restock
+    Admin notified to restock
 
 4. Admin views reports
    Login → Reports → Select Daily/Weekly/Monthly
-   📊 View sales trends and make decisions
+    View sales trends and make decisions
 ```
 
 ---
